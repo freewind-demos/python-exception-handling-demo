@@ -1,18 +1,12 @@
-# Python 异常处理
+# Python exception-handling
 
 ## 启动
 
 ```bash
-python exception.py
+python python-exception-handling-demo/*.py
 ```
 
-## try-except
+## 教程
 
-```python
-try:
-    # 可能出错的代码
-except ExceptionType:
-    # 处理错误
-finally:
-    # 总是执行
-```
+Python exception-handling 示例。
+
